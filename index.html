@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Synth Breaker — Full-Screen Neon Breakout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Synth Breaker arcade game"></canvas>
+  <div class="hud">
+    <div class="stat">SCORE <strong id="score">0</strong></div>
+    <div class="stat">BEST <strong id="best">0</strong></div>
+    <div class="stat">WAVE <strong id="wave">1</strong></div>
+    <div class="stat">LIVES <strong id="lives">3</strong></div>
+    <button id="btn-mute" class="btn" type="button" aria-label="Toggle sound">SFX ON</button>
+    <button id="btn-pause" class="btn" type="button" aria-label="Pause game">PAUSE</button>
+  </div>
+  <div id="overlay" class="overlay">
+    <h1>SYNTH BREAKER</h1>
+    <p>Move mouse, drag touch, or use ← / → keys. Space to launch.</p>
+    <button id="btn-start" class="start-btn" type="button">PLAY</button>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
